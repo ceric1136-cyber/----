@@ -1,0 +1,23 @@
+2025-12-30 09:46:07,894 - AKToolsLog - INFO - 这是一个信息级别的日志消息
+2025-12-30 09:46:26,245 - AKToolsLog - INFO - 这是一个信息级别的日志消息
+2025-12-30 09:47:52,321 - AKToolsLog - INFO - 获取到 stock_sse_summary 的数据
+2025-12-30 09:59:32,073 - AKToolsLog - INFO - 获取到 stock_szse_summary 的数据
+2025-12-30 10:01:03,359 - AKToolsLog - INFO - 获取到 stock_zh_a_spot_em 的数据
+2025-12-30 10:14:59,914 - AKToolsLog - INFO - 获取到 stock_zh_a_spot_em 的数据
+2025-12-30 10:16:54,594 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:18:48,596 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:19:37,072 - AKToolsLog - INFO - 未找到该接口，请升级 AKShare 到最新版本并在文档中确认该接口的使用方式：https://akshare.akfamily.xyz
+2025-12-30 10:21:59,516 - AKToolsLog - INFO - 未找到该接口，请升级 AKShare 到最新版本并在文档中确认该接口的使用方式：https://akshare.akfamily.xyz
+2025-12-30 10:23:23,123 - AKToolsLog - INFO - 未找到该接口，请升级 AKShare 到最新版本并在文档中确认该接口的使用方式：https://akshare.akfamily.xyz
+2025-12-30 10:28:44,870 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:30:38,497 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:31:25,197 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:32:08,690 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:32:42,124 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:34:03,676 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:34:07,834 - AKToolsLog - INFO - 获取到 stock_zh_a_hist 的数据
+2025-12-30 10:37:51,790 - AKToolsLog - INFO - 获取到 stock_zh_a_spot_em 的数据
+2025-12-30 10:38:15,162 - AKToolsLog - INFO - 获取到 stock_zh_a_spot_em 的数据
+2025-12-30 10:40:35,807 - AKToolsLog - INFO - 获取到 stock_sh_a_spot_em 的数据
+2025-12-30 15:46:29,343 - AKToolsLog - INFO - 获取到 stock_sh_a_spot_em 的数据
+2025-12-30 15:47:22,969 - AKToolsLog - INFO - 获取到 stock_sz_a_spot_em 的数据
